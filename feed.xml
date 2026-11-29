@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:27:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:34:25 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Sunday, November 29, 2026</title>
+      <description>Applied AI: Applied AI: Powering industries, boosting commerce, and optimizing core tech. | Healthcare Delivery Innovation: AI, investment, and wound-healing breakthroughs drive healthcare delivery innovation. | Iran-US Conflict: As Iran attacks US forces via Starlink, US strikes a Chinese vessel, and troops flee, the Persian Gulf conflict expands. | Miami Beach Local: North Miami Beach voters rejected a measure to move local elections, while Baptist Health terminated a lease on its Miami Beach facility impacting the city. | Mumbai Infrastructure: Mumbai infrastructure stirs: Metro protest looms, expressway tenders extended, civic works approved. | OpenClaw: OpenClaw extends agent capabilities and hardware compatibility as Google&apos;s Gemini builds its own ecosystem.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_sunday_november_29_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1795948465411-v4nngo</guid>
+      <pubDate>Sun, 29 Nov 2026 10:34:25 GMT</pubDate>
+      <itunes:duration>198</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Saturday, November 28, 2026</title>
       <description>Applied AI: Applied AI tackles economic crime, fortifies cyber defenses, and formalizes deployment expertise. | Iran-US Conflict: U.S. bombs Iran, disables ship over blockade, claims victory with a deal offer, while China warns on oil. | Miami Beach Local: Miami-Dade Man Fatally Shot Multiple Times. | Mumbai Infrastructure: Mumbai&apos;s infrastructure makes strides with new energy plants, power upgrades, and diverse projects, eyeing retail investment. | OpenClaw: OpenClaw highlights its &apos;Knowledge&apos; feature, showcases the Fleetlayer framework for AI agents, and offers hosting Black Friday deals.</description>
