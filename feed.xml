@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:10:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:26:35 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Sunday, December 6, 2026</title>
+      <description>Applied AI: Anthropic and OpenAI expand Applied AI operations in India as EliseAI and TypeSafe AI build new systems utilizing the Jev framework. | Healthcare Delivery Innovation: GSMA’s scaling strategies and Medicall Mumbai 2026 aim to strengthen the healthcare ecosystem by transitioning connected and indigenous innovations into real-world clinical impact. | Iran-US Conflict: Iran requests Britain mediate a peace agreement with the Trump administration while warning that previous negotiations with the U.S. have historically resulted in further conflict. | Miami Arts &amp; Culture: Miami arts non-profits prepare for potential funding shortages even as Art Week debuts major commercial collaborations and technology-focused exhibitions. | Mumbai Infrastructure: Mumbai accelerates connectivity through a 340-km water transport network, Adani’s strategic port acquisition, and rail upgrades for 160 kmph speeds. | OpenClaw: OpenClaw marks its one-year anniversary by launching the Sigil authorization protocol, the Lapwing local gateway, and the LLclaw deployment tool while processing 27 trillion tokens of Google’s Gemini 4 Neon release.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_sunday_december_6_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1796552795527-dq57gg</guid>
+      <pubDate>Sun, 06 Dec 2026 10:26:35 GMT</pubDate>
+      <itunes:duration>181</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Wednesday, December 2, 2026</title>
       <description>Mumbai Infrastructure: Western Railway is planning a Rs. 980 mn coaching depot in Mumbai, and Nokia has partnered with Neysa to scale AI infrastructure in India by deploying an AMD MI350X GPU cluster in Mumbai.</description>
