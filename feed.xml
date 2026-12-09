@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 10:32:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:28:53 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Wednesday, December 9, 2026</title>
+      <description>Applied AI: Applied AI scales through new skill certifications, $18 million for custom agents, expanded enterprise workflows, and a $1.49 billion data center debt offering. | Healthcare Delivery Innovation: Startup Innovodigm develops microneedle patches as an alternative mechanism for vaccine delivery. | Iran-US Conflict: The U.S. Treasury Department sanctions Tehran under &apos;Operation Economic Outcast&apos; while Iran highlights Iraq’s &apos;important role&apos; in diplomatic efforts to reduce regional tensions. | Miami Arts &amp; Culture: Miami’s cultural landscape expands through colossal ocean-inspired sculpture, new student education partnerships, and a preference for non-AI works as fresh annual programming begins. | Miami Beach Local: A judge cleared the ‘Live Local’ tower at 1501 Collins Avenue to proceed while intensifying G20 security and a resort bomb threat prompted South Florida roadway closures. | Mumbai Infrastructure: Mumbai debuts electric hydrofoil water taxis as the BMC seeks ₹50,000 crore from international financial institutions and faces escalating public opposition to infrastructure-related tree removal. | OpenClaw: Hackers have launched a massive SSH brute-force and password attack campaign targeting OpenClaw and Claude AI agent accounts as PiChamber enables agent synchronization across desktop, browser, and mobile platforms and competitor ChatGPT agents support ‘Dotmail.’</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_wednesday_december_9_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1796812133200-glczs1</guid>
+      <pubDate>Wed, 09 Dec 2026 10:28:53 GMT</pubDate>
+      <itunes:duration>197</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Tuesday, December 8, 2026</title>
       <description>Applied AI: Applied AI scales through a $41 billion total contract backlog and new security seed funding while engineers launch storytelling tools, even as the market initiates a reassessment of AI-related valuations. | Digital Health Competitive Landscape: The digital health landscape evolves as Kenya’s 2025 Kenya–US health data-sharing agreement is declared unconstitutional, India transitions to active resources, and MedicAlert connects emergency responders to nurse-verified records. | Healthcare Delivery Innovation: France and India deepen innovation cooperation and HealthKois Fund III secures $80 million as manufacturing frameworks navigate the dual challenge of speed and reliability. | Iran-US Conflict: U.S. commanders demand a formal definition of &quot;victory&quot; amid strategic uncertainty as clashes erupt in Lebanon and strikes hit a Qatari vessel and port facilities in Yemen. | Miami Arts &amp; Culture: A new critical assessment evaluates the perceived decline in the relevance and presence of the cryptocurrency sector at Art Basel. | Miami Beach Local: North Miami Beach police investigate the death of a 3-month-old girl found deceased inside a hot vehicle. | Mumbai Infrastructure: Mumbai infrastructure faces scrutiny as a PIL seeks a Navi Mumbai Airport cargo review and the Economic Survey reports a significant vertical density gap. | OpenClaw: Developers are porting OpenClaw to Android and building Knowledge Hubs, even as community sentiment shifts toward viewing the early 2026 “toy” as being superseded by specialized competitors like Grok Bot, Instinct, and Dots. | Tele-Mental Health Regulation: Authorities coordinate the responsible integration of Artificial Intelligence and Digital Public Infrastructure into mental health services while reviewing outreach progress in Jammu &amp; Kashmir.</description>
