@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:30:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:33:02 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Friday, December 11, 2026</title>
+      <description>Applied AI: Applied AI scales in finance and science via Millennium, Rogo, and Simplefold2, while Senator Warren calls for legal accountability for the CEO of Nvidia. | Digital Health Competitive Landscape: New market analysis examines the healthcare information technology outsourcing landscape as industry commentary reports digital health adoption is failing to translate into measurable impact. | Healthcare Delivery Innovation: WellSpan Health, Kenya’s Ministry of Defence, and India’s AIIMS facilities are advancing healthcare delivery innovation through dedicated technology validation institutes, digital modernization platforms, and national research hubs. | Iran-US Conflict: Military reports warn exhausted U.S. forces pushed to a ‘breaking point’ face heightened concerns over potential friendly-fire incidents. | Miami Arts &amp; Culture: Miami’s $2.1 billion arts sector is expanding its 2027 schedules, yet local artists are relocating as 72% earn below a living wage. | Miami Beach Local: Robotaxis and a food waste pilot launch in South Florida amid a 500% increase in fatalities linked to the high-speed chase policy and presidential flight restrictions. | Mumbai Infrastructure: Mumbai infrastructure is set for a major boost with a ₹468-crore upgrade for Lokmanya Tilak Terminus and a ₹42,336 crore investment push by the MMRDA for the 2027-28 period. | OpenClaw: OpenClaw agents face arbitrary command execution risks from email-delivered prompt injections as a new multiplayer AI workspace launches amidst a market partitioned into Chinese model cliques. | Tele-Mental Health Regulation: India promotes mental health awareness as Tele-MANAS surpasses 4.95 million calls while Uganda discusses leveraging tele-psychiatry to transform service delivery.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_friday_december_11_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1796985182928-zdkiuf</guid>
+      <pubDate>Fri, 11 Dec 2026 10:33:02 GMT</pubDate>
+      <itunes:duration>264</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Thursday, December 10, 2026</title>
       <description>Applied AI: State Attorneys General launch a privacy inquiry into the Apple Watch and AI data center costs rise while the completion date for the Dorothy 3A infrastructure project is extended to December 11. | Digital Health Competitive Landscape: AI-based measurements of heart scans demonstrate a stronger link to patient survival outcomes than measurements taken by clinicians as Turkey manages more than 40 national digital health platforms. | Healthcare Delivery Innovation: Strategic roadmaps and regional initiatives are accelerating healthcare delivery innovation through the integration of clinical artificial intelligence, advanced diagnostic technologies, and expanded provincial access. | Iran-US Conflict: The Iran-US conflict triggers parallel crises as domestic funding feuds collapse attempts to avoid a U.S. government shutdown and economic pressure exacerbates a nationwide public-sector shutdown in Iran. | Miami Arts &amp; Culture: Rockstar Games&apos; GTA VI drives unprecedented international visibility for Miami&apos;s aesthetic, placing the city in a global cultural spotlight. | Miami Beach Local: Miami Beach navigates canceled G20 logistics, a commissioner’s lawsuit against the mayor, community denouncements of rising antisemitism, and an arrest for allegedly punching a 12-year-old boy. | Mumbai Infrastructure: Mumbai expands regional infrastructure through a new Debris Tracking System, a LEED Gold-certified airport terminal, a 340-km water transport network, and multimodal access for the Dighi Port Industrial Area. | OpenClaw: A new local LLM coding agent featuring &apos;Warm KV fcache&apos; has launched as users warn of security risks and manual credit activation for its Google AI Ultra integration.</description>
