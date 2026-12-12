@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:33:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:29:08 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Saturday, December 12, 2026</title>
+      <description>Digital Health Competitive Landscape: Digital health services expand through paperless initiatives in Balochistan and a new website from Maranatha Health Uganda, ahead of an upcoming four-day showcase for digital progress and health innovation. | Healthcare Delivery Innovation: Healthcare delivery innovation focuses on integrating medical value into UHC frameworks, aligning clinical leadership with oncology evidence, and scaling cross-border ecosystems through smart pharma integration. | Iran-US Conflict: Operational risks near Iran have intensified, highlighted by a U.S. pilot mistakenly &apos;locking on&apos; to a downed F-16 amid official warnings of severe airspace dangers. | Miami Arts &amp; Culture: Miami’s cultural presence expands as MoCAAD secures a permanent Overtown home, WDNA hosts its Jazz Gallery Arts Experience, and COOFANDY leverages Art Week for American television programming. | Miami Beach Local: Palm Beach authorizes temporary air defense systems while Miami Beach police arrest a suspect linked to residential burglaries. | Mumbai Infrastructure: Mumbai expands its infrastructure with ₹9,500 crore in bonds for rail and pod taxi projects, navigating road demolitions and pollution-related construction pauses. | OpenClaw: OpenClaw shifts toward specialized narrow agent roles and dedicated local hardware execution supported by dynamic task redirection and the new Hi Harness platform.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_saturday_december_12_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797071348581-edelb1</guid>
+      <pubDate>Sat, 12 Dec 2026 10:29:08 GMT</pubDate>
+      <itunes:duration>235</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Friday, December 11, 2026</title>
       <description>Applied AI: Applied AI scales in finance and science via Millennium, Rogo, and Simplefold2, while Senator Warren calls for legal accountability for the CEO of Nvidia. | Digital Health Competitive Landscape: New market analysis examines the healthcare information technology outsourcing landscape as industry commentary reports digital health adoption is failing to translate into measurable impact. | Healthcare Delivery Innovation: WellSpan Health, Kenya’s Ministry of Defence, and India’s AIIMS facilities are advancing healthcare delivery innovation through dedicated technology validation institutes, digital modernization platforms, and national research hubs. | Iran-US Conflict: Military reports warn exhausted U.S. forces pushed to a ‘breaking point’ face heightened concerns over potential friendly-fire incidents. | Miami Arts &amp; Culture: Miami’s $2.1 billion arts sector is expanding its 2027 schedules, yet local artists are relocating as 72% earn below a living wage. | Miami Beach Local: Robotaxis and a food waste pilot launch in South Florida amid a 500% increase in fatalities linked to the high-speed chase policy and presidential flight restrictions. | Mumbai Infrastructure: Mumbai infrastructure is set for a major boost with a ₹468-crore upgrade for Lokmanya Tilak Terminus and a ₹42,336 crore investment push by the MMRDA for the 2027-28 period. | OpenClaw: OpenClaw agents face arbitrary command execution risks from email-delivered prompt injections as a new multiplayer AI workspace launches amidst a market partitioned into Chinese model cliques. | Tele-Mental Health Regulation: India promotes mental health awareness as Tele-MANAS surpasses 4.95 million calls while Uganda discusses leveraging tele-psychiatry to transform service delivery.</description>
