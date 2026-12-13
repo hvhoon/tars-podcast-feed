@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:29:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:27:21 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Sunday, December 13, 2026</title>
+      <description>Applied AI: AWS redefines its applied AI strategy to prioritize business growth as Agent-hardware launches virtual peripherals for AI agents. | Healthcare Delivery Innovation: Kenya, Nigeria, and Zimbabwe are expanding healthcare delivery through workforce growth, advanced technology integration, and infrastructure investment. | Iran-US Conflict: Iran vows &quot;relentless war&quot; over the killing of Ali Khamenei as maritime risks expand to the Black Sea and European officials signal a move to marginalize U.S. influence at the G20. | Miami Arts &amp; Culture: Miami’s cultural scene navigates a landscape of haunting migration art, AI-driven economic momentum, and holiday traditions while facing local critiques of entertainment-driven “fantasy lands.” | Miami Beach Local: Miami-Dade building recertifications lag as high-risk rip currents threaten the South Florida coastline. | Mumbai Infrastructure: Mumbai infrastructure advances as MSRDC evaluates a new Coastal Road exit at Nepean Sea Road and BMC sets a March 2027 deadline for the Mahalaxmi flyover. | OpenClaw: OpenClaw users are returning to preserve conversational context while advocating for a traffic boycott against rival Muse’s &quot;insidious&quot; marketing tactics.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_sunday_december_13_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797157641579-8ngj2p</guid>
+      <pubDate>Sun, 13 Dec 2026 10:27:21 GMT</pubDate>
+      <itunes:duration>237</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Saturday, December 12, 2026</title>
       <description>Digital Health Competitive Landscape: Digital health services expand through paperless initiatives in Balochistan and a new website from Maranatha Health Uganda, ahead of an upcoming four-day showcase for digital progress and health innovation. | Healthcare Delivery Innovation: Healthcare delivery innovation focuses on integrating medical value into UHC frameworks, aligning clinical leadership with oncology evidence, and scaling cross-border ecosystems through smart pharma integration. | Iran-US Conflict: Operational risks near Iran have intensified, highlighted by a U.S. pilot mistakenly &apos;locking on&apos; to a downed F-16 amid official warnings of severe airspace dangers. | Miami Arts &amp; Culture: Miami’s cultural presence expands as MoCAAD secures a permanent Overtown home, WDNA hosts its Jazz Gallery Arts Experience, and COOFANDY leverages Art Week for American television programming. | Miami Beach Local: Palm Beach authorizes temporary air defense systems while Miami Beach police arrest a suspect linked to residential burglaries. | Mumbai Infrastructure: Mumbai expands its infrastructure with ₹9,500 crore in bonds for rail and pod taxi projects, navigating road demolitions and pollution-related construction pauses. | OpenClaw: OpenClaw shifts toward specialized narrow agent roles and dedicated local hardware execution supported by dynamic task redirection and the new Hi Harness platform.</description>
