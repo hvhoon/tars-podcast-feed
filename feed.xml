@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:26:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:25:19 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Thursday, December 17, 2026</title>
+      <description>Applied AI: Apple launches on-device performance benchmarking and secure developer tooling while community warnings label automated ‘Written by AI’ checks a dangerous precedent. | Iran-US Conflict: Iran declares its &apos;restraint is over&apos; and warns of pre-emptive strikes on U.S. naval vessels as Xi Jinping pressures Trump to &apos;end it now&apos; amid global energy threats. | Mumbai Infrastructure: Mumbai accelerates ambitious infrastructure through land acquisition funding and a new Victoria Dock marina while grappling with a 44% BEST bus fleet shrinkage and large-scale tree removal. | OpenClaw: OpenClaw expands its macOS ecosystem with the launch of the Arden personal agent, life-changing acclaim from Ben Affleck, and new multi-device hardware scaling results.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_thursday_december_17_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797503119786-hh89et</guid>
+      <pubDate>Thu, 17 Dec 2026 10:25:19 GMT</pubDate>
+      <itunes:duration>137</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Wednesday, December 16, 2026</title>
       <description>Healthcare Delivery Innovation: Global stakeholders are scaling healthcare delivery innovation through long-term blueprints, ultramodern infrastructure, and strategic workforce development programs. | Iran-US Conflict: Iranian military issues tactical warning claiming capability to seize U.S. warplanes within the conflict theater. | Miami Arts &amp; Culture: The Coconut Grove Arts Festival sets its 2027 return to Biscayne Bay for February 13–15, featuring its traditional mix of art, food, and live music. | Miami Beach Local: Miami Beach deploys specialized police units for G20 summit security as participants dine at Mar-a-Lago and residents receive internal access to municipal operations to increase local engagement. | Mumbai Infrastructure: Mumbai advances infrastructure through new metro office space, waste management models for other cities, and sustained naval manufacturing. | OpenClaw: OpenClaw ecosystem efficiency grows as Clearway enables automated agent messaging while participants identify Skydive as a higher-performance and more robust version of the framework.</description>
