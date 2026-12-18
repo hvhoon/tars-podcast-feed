@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:25:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:22:05 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Friday, December 18, 2026</title>
+      <description>Applied AI: Applied AI expands through Artha Group’s ₹619 crore venture fund, Mailspring 2.0’s local plugins, and New Mexico State University’s new Bachelor of Science program. | Healthcare Delivery Innovation: Strategic leadership appointments and drone demonstrations underscore the need to prioritize organizational strategy in healthcare delivery innovation, despite inconsistent alignment with national frameworks. | Iran-US Conflict: A U.S. Air Force officer has resigned in protest of the war as Iran states no &quot;serious negotiation process&quot; is currently underway with the United States. | Miami Beach Local: Heavy rainfall halts flights at Fort Lauderdale-Hollywood International Airport as a flash flood warning is issued for the neighboring area. | Mumbai Infrastructure: Mumbai advances Metro Gold Line and &apos;4th Mumbai&apos; plans even as stop-work notices disrupt 56 infrastructure construction sites.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_friday_december_18_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797589325619-9ujlaf</guid>
+      <pubDate>Fri, 18 Dec 2026 10:22:05 GMT</pubDate>
+      <itunes:duration>147</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Thursday, December 17, 2026</title>
       <description>Applied AI: Apple launches on-device performance benchmarking and secure developer tooling while community warnings label automated ‘Written by AI’ checks a dangerous precedent. | Iran-US Conflict: Iran declares its &apos;restraint is over&apos; and warns of pre-emptive strikes on U.S. naval vessels as Xi Jinping pressures Trump to &apos;end it now&apos; amid global energy threats. | Mumbai Infrastructure: Mumbai accelerates ambitious infrastructure through land acquisition funding and a new Victoria Dock marina while grappling with a 44% BEST bus fleet shrinkage and large-scale tree removal. | OpenClaw: OpenClaw expands its macOS ecosystem with the launch of the Arden personal agent, life-changing acclaim from Ben Affleck, and new multi-device hardware scaling results.</description>
