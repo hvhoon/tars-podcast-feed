@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:22:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:24:14 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Saturday, December 19, 2026</title>
+      <description>Applied AI: Anthropic replaces traditional IT services and plans an India lab while Apple gates Siri features and LiteRT achieves 10,000 tokens per second prefill performance. | Healthcare Delivery Innovation: Healthcare innovation is shifting toward building system resilience and achieving measurable human impact through localized care delivery and strategic AI integration. | Iran-US Conflict: Tehran accuses the U.S. of arming dissidents and threatens to strike warships as oil tankers burn in the Strait of Hormuz and Gulf allies open diplomatic channels. | Miami Beach Local: Miami Beach navigates significant flash flooding as historians share personal accounts of Holocaust and civil rights struggles during a local memorial event. | OpenClaw: OpenClaw is scaling its agent capabilities through high-capacity hosted access, real-time live corrections for coding, and new managed application support on Hostinger.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_saturday_december_19_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797675854960-t61gua</guid>
+      <pubDate>Sat, 19 Dec 2026 10:24:14 GMT</pubDate>
+      <itunes:duration>171</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Friday, December 18, 2026</title>
       <description>Applied AI: Applied AI expands through Artha Group’s ₹619 crore venture fund, Mailspring 2.0’s local plugins, and New Mexico State University’s new Bachelor of Science program. | Healthcare Delivery Innovation: Strategic leadership appointments and drone demonstrations underscore the need to prioritize organizational strategy in healthcare delivery innovation, despite inconsistent alignment with national frameworks. | Iran-US Conflict: A U.S. Air Force officer has resigned in protest of the war as Iran states no &quot;serious negotiation process&quot; is currently underway with the United States. | Miami Beach Local: Heavy rainfall halts flights at Fort Lauderdale-Hollywood International Airport as a flash flood warning is issued for the neighboring area. | Mumbai Infrastructure: Mumbai advances Metro Gold Line and &apos;4th Mumbai&apos; plans even as stop-work notices disrupt 56 infrastructure construction sites.</description>
