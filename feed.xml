@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:24:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:21:02 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Sunday, December 20, 2026</title>
+      <description>Healthcare Delivery Innovation: New research hubs, entrepreneurship funds, and advanced digital tools are driving healthcare delivery innovation to expand operational possibilities and foster institutional trust through clinical excellence. | Iran-US Conflict: As the Senate investigates the military campaign and service members reportedly defy orders, the U.S. remains no closer to ending the conflict while Saudi Arabia vows a &quot;firm response&quot; to Houthi strikes. | Miami Beach Local: Stationary thunderstorm douses Miami Beach with 9 inches of rain in one night, totaling four times the normal December average. | Mumbai Infrastructure: Mumbai advances metro safety checks and bullet train milestones as the BMC eyes bond funding and 16,000 trees face risk of removal or transplantation.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_sunday_december_20_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797762062687-16v201</guid>
+      <pubDate>Sun, 20 Dec 2026 10:21:02 GMT</pubDate>
+      <itunes:duration>146</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Saturday, December 19, 2026</title>
       <description>Applied AI: Anthropic replaces traditional IT services and plans an India lab while Apple gates Siri features and LiteRT achieves 10,000 tokens per second prefill performance. | Healthcare Delivery Innovation: Healthcare innovation is shifting toward building system resilience and achieving measurable human impact through localized care delivery and strategic AI integration. | Iran-US Conflict: Tehran accuses the U.S. of arming dissidents and threatens to strike warships as oil tankers burn in the Strait of Hormuz and Gulf allies open diplomatic channels. | Miami Beach Local: Miami Beach navigates significant flash flooding as historians share personal accounts of Holocaust and civil rights struggles during a local memorial event. | OpenClaw: OpenClaw is scaling its agent capabilities through high-capacity hosted access, real-time live corrections for coding, and new managed application support on Hostinger.</description>
