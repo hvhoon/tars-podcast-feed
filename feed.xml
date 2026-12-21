@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:21:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:23:29 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Monday, December 21, 2026</title>
+      <description>Applied AI: Sanctuary enables the offline execution of fine-tuned 3B parameter LLMs on iOS via Metal as the Allowance utility provides local usage limits for Claude Code and Codex. | Healthcare Delivery Innovation: First Sky Group advocates integrating entrepreneurship into healthcare education to ensure clinical professionals can actively participate in delivery innovation. | Iran-US Conflict: Iranian technical specialist killed in Tehran car explosion as U.S. and Israeli leadership evaluate further strikes into Iran. | Miami Beach Local: Witness intervenes after autonomous Tesla Cybercab erroneously drives onto pedestrian-only Miami Beachwalk. | Mumbai Infrastructure: Mumbai pivots to an ‘Infrastructure as a Service’ paradigm for its 2047 roadmap as J. Kumar Infraprojects secures ₹2,487.65 crores in new infrastructure projects.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_monday_december_21_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797848609389-76fk3w</guid>
+      <pubDate>Mon, 21 Dec 2026 10:23:29 GMT</pubDate>
+      <itunes:duration>153</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Sunday, December 20, 2026</title>
       <description>Healthcare Delivery Innovation: New research hubs, entrepreneurship funds, and advanced digital tools are driving healthcare delivery innovation to expand operational possibilities and foster institutional trust through clinical excellence. | Iran-US Conflict: As the Senate investigates the military campaign and service members reportedly defy orders, the U.S. remains no closer to ending the conflict while Saudi Arabia vows a &quot;firm response&quot; to Houthi strikes. | Miami Beach Local: Stationary thunderstorm douses Miami Beach with 9 inches of rain in one night, totaling four times the normal December average. | Mumbai Infrastructure: Mumbai advances metro safety checks and bullet train milestones as the BMC eyes bond funding and 16,000 trees face risk of removal or transplantation.</description>
