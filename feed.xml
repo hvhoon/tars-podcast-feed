@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:23:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:19:38 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Tuesday, December 22, 2026</title>
+      <description>Applied AI: Apple and OpenAI release new technologies while global academic partnerships and strategic leadership hires accelerate the expansion of applied AI. | Healthcare Delivery Innovation: Nigeria’s ₦30 million tech investment and student-led AI innovations join Phytopharma’s 50-year pharmaceutical milestone in Vietnam to drive advancements in healthcare delivery. | Iran-US Conflict: Rapidly exhausting missile stocks and 19,000 diverted troops derail the $1.15 trillion U.S. defense bill as Iraq condemns a drone strike that killed four individuals. | Mumbai Infrastructure: Mumbai accelerates its infrastructure expansion through strategic land leasing, AI-powered rail maintenance, the approval of an airport-linking metro corridor, and the completion of the Jogeshwari Terminus.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_tuesday_december_22_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1797934778292-kxvh2w</guid>
+      <pubDate>Tue, 22 Dec 2026 10:19:38 GMT</pubDate>
+      <itunes:duration>171</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Monday, December 21, 2026</title>
       <description>Applied AI: Sanctuary enables the offline execution of fine-tuned 3B parameter LLMs on iOS via Metal as the Allowance utility provides local usage limits for Claude Code and Codex. | Healthcare Delivery Innovation: First Sky Group advocates integrating entrepreneurship into healthcare education to ensure clinical professionals can actively participate in delivery innovation. | Iran-US Conflict: Iranian technical specialist killed in Tehran car explosion as U.S. and Israeli leadership evaluate further strikes into Iran. | Miami Beach Local: Witness intervenes after autonomous Tesla Cybercab erroneously drives onto pedestrian-only Miami Beachwalk. | Mumbai Infrastructure: Mumbai pivots to an ‘Infrastructure as a Service’ paradigm for its 2047 roadmap as J. Kumar Infraprojects secures ₹2,487.65 crores in new infrastructure projects.</description>
