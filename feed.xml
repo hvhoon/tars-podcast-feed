@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:20:55 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:22:08 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Saturday, December 26, 2026</title>
+      <description>Applied AI: More than 3,700 bank employees have reportedly lost their positions as a result of artificial intelligence implementation. | Iran-US Conflict: Tehran links the reopening of the Strait of Hormuz to the total cessation of United States military operations as maritime hostilities reach record intensity and proxy drone strikes expand to Kuwait. | Mumbai Infrastructure: Mumbai initiates a ₹16,000 crore rail overhaul to enhance safety as property investment interest shifts from Metro stations toward new small-scale roads and bridge projects. | OpenClaw: OpenClaw launches a task self-repair feature unable to identify failures flagged as successful while Windows users are advised to verify installations for potential compromises following the skills.sh suspension.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_saturday_december_26_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798280528771-6ll95p</guid>
+      <pubDate>Sat, 26 Dec 2026 10:22:08 GMT</pubDate>
+      <itunes:duration>111</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Friday, December 25, 2026</title>
       <description>Applied AI: Gujarat mandates an eight-hour foundational AI course for all first-year college students as analysts upgrade Applied Digital, identifying a &apos;compelling entry point&apos; in AI infrastructure valuations. | Iran-US Conflict: Iran conducts a domestic &apos;war on dissent&apos; while military operations against the U.S. involve ship explosions in the Strait of Hormuz and strikes in Sanaa. | Miami Arts &amp; Culture: New high-definition releases showcase Miami’s culture through a cinematic study of Art Basel 2026 and 4K remastered archival NOTUS Flying Solo swimwear showcases. | Miami Beach Local: Miami Beach authorities respond to causeway and street closures following a hit-and-run and holiday events, while also managing a felony firearms seizure and a capsized boat washing ashore.</description>
