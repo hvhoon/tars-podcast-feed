@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:22:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:18:05 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Sunday, December 27, 2026</title>
+      <description>Applied AI: Abu Dhabi’s Open Innovation AI reportedly seeks a $3 billion valuation in a stake sale. | Iran-US Conflict: The conflict with Iran costs the US $2 billion per day as Iranian officials assert no serious negotiation process is underway to end the war. | Mumbai Infrastructure: Mumbai advances infrastructure through a ₹39,369 crore airport expansion, new manhole safety barricades, and a heritage-themed urban garden in Worli.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_sunday_december_27_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798366685957-kxl4k2</guid>
+      <pubDate>Sun, 27 Dec 2026 10:18:05 GMT</pubDate>
+      <itunes:duration>94</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Saturday, December 26, 2026</title>
       <description>Applied AI: More than 3,700 bank employees have reportedly lost their positions as a result of artificial intelligence implementation. | Iran-US Conflict: Tehran links the reopening of the Strait of Hormuz to the total cessation of United States military operations as maritime hostilities reach record intensity and proxy drone strikes expand to Kuwait. | Mumbai Infrastructure: Mumbai initiates a ₹16,000 crore rail overhaul to enhance safety as property investment interest shifts from Metro stations toward new small-scale roads and bridge projects. | OpenClaw: OpenClaw launches a task self-repair feature unable to identify failures flagged as successful while Windows users are advised to verify installations for potential compromises following the skills.sh suspension.</description>
