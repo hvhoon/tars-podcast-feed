@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:18:05 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:23:14 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Monday, December 28, 2026</title>
+      <description>Applied AI: Google implements Gemini security guardrails for cryptography as Turkmenistan launches a national AI model optimized for its language. | Iran-US Conflict: Tehran rejected a secret peace offer as Donald Trump Jr. voiced disapproval of the war and military commanders were reportedly kept in the dark regarding joint campaigns with Israel. | Miami Beach Local: Fatal violence strikes the Miami Beach area following a murder-suicide and a stabbing that left a father dead and two others wounded. | Mumbai Infrastructure: Mumbai infrastructure advances with a mangrove mitigation initiative for the Coastal Road and a construction milestone update for Metro Line 9 Phase 2. | OpenClaw: Tencent tests cloud storage for OpenClaw and DeepSeek frameworks as Fabr AI Memory hits 98% accuracy on the LongMemEval-S benchmark.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_monday_december_28_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798453394678-yi6dna</guid>
+      <pubDate>Mon, 28 Dec 2026 10:23:14 GMT</pubDate>
+      <itunes:duration>117</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Sunday, December 27, 2026</title>
       <description>Applied AI: Abu Dhabi’s Open Innovation AI reportedly seeks a $3 billion valuation in a stake sale. | Iran-US Conflict: The conflict with Iran costs the US $2 billion per day as Iranian officials assert no serious negotiation process is underway to end the war. | Mumbai Infrastructure: Mumbai advances infrastructure through a ₹39,369 crore airport expansion, new manhole safety barricades, and a heritage-themed urban garden in Worli.</description>
