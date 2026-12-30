@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:23:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:15:14 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Wednesday, December 30, 2026</title>
+      <description>Healthcare Delivery Innovation: Healthcare innovation is pivoting toward business growth through the integration of preventive care, expanded access, and the transition from isolated local successes to standardized system-wide implementation. | Mumbai Infrastructure: Western Line local train operations transition to Harbour Line platforms for the sector between Bandra and Jogeshwari.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_wednesday_december_30_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798625714694-4rk37g</guid>
+      <pubDate>Wed, 30 Dec 2026 10:15:14 GMT</pubDate>
+      <itunes:duration>51</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Tuesday, December 29, 2026</title>
       <description>Applied AI: Apple’s AirPods Pro 3 face storage-depletion issues from software typos while analysts favor Applied Materials over Dell for 2027 AI infrastructure investment. | Healthcare Delivery Innovation: The UAE and region enter 2027 at the forefront of healthcare delivery and tech adoption as the MedTech sector prioritizes industry resilience and innovation for future systems. | Iran-US Conflict: Iranian operations disable secure U.S. Army phone systems and down multiple F-15 fighter jets in a significant tactical escalation. | Miami Beach Local: Authorities arrest a 52-year-old massage therapist for molesting a 14-year-old boy at a North Miami Beach spa. | Mumbai Infrastructure: Mumbai expands infrastructure with ₹50,000 crore planned for metro and road projects, a finance hub above the bullet train station, and the rollout of driverless trainsets for Metro Lines 4 and 4A.</description>
