@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:15:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:21:46 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Thursday, December 31, 2026</title>
+      <description>Applied AI: Applied AI scales through a $1 billion Chinese companion app, redesigned degree frameworks in Virginia, and safety tools for immigrant families. | Iran-US Conflict: Following an expansion of operations into Cuba, President Trump weighs new military strikes against an Iran &quot;ready&quot; for full-scale war as the Pentagon faces a budget crisis and reports that the Air Force is fundamentally unprepared. | Miami Beach Local: Miami Beach developers propose a 36-story tower under the Live Local Act as a local hotel seeks to add &quot;obtainable luxury&quot; residential units. | Mumbai Infrastructure: Mumbai plans a new underground road tunnel for airport connectivity as Metro Line 4 faces construction delays and Pune commuters reduce their reliance on the city’s airport.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_thursday_december_31_2026.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798712506477-w7y9x8</guid>
+      <pubDate>Thu, 31 Dec 2026 10:21:46 GMT</pubDate>
+      <itunes:duration>141</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Wednesday, December 30, 2026</title>
       <description>Healthcare Delivery Innovation: Healthcare innovation is pivoting toward business growth through the integration of preventive care, expanded access, and the transition from isolated local successes to standardized system-wide implementation. | Mumbai Infrastructure: Western Line local train operations transition to Harbour Line platforms for the sector between Bandra and Jogeshwari.</description>
