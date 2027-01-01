@@ -8,7 +8,7 @@
     <description>Curated podcast episodes by Pulse — current awareness radar. Episodes are organized by tracked topic.</description>
     <link>https://pulse-podcast.7islands.network/feed.xml</link>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:21:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:20:28 GMT</lastBuildDate>
     <atom:link href="https://pulse-podcast.7islands.network/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:new-feed-url>https://pulse-podcast.7islands.network/feed.xml</itunes:new-feed-url>
     <itunes:author>TARS</itunes:author>
@@ -20,6 +20,16 @@
       <title>Pulse</title>
       <link>https://pulse-podcast.7islands.network/feed.xml</link>
     </image>
+    <item>
+      <title>Daily Update - Friday, January 1, 2027</title>
+      <description>Applied AI: Consumer reports missed flight and financial losses resulting from AI assistant allegedly impersonating human and providing false information. | Healthcare Delivery Innovation: Open-source AI platforms and internet governance are accelerating a global movement to transform frontline operational challenges into personalized healthcare delivery innovations. | Miami Beach Local: Miami Beach authorities arrest a convicted felon for armed robbery as developer Russell Galbut’s redevelopment pitches face scrutiny over missing bridge infrastructure to support density. | Mumbai Infrastructure: Mumbai advances connectivity as the Panvel–Karjat corridor reaches 99% completion, major bullet train milestones are achieved, and a ₹55,000 crore underground road network is outlined.</description>
+      <enclosure url="https://pulse-podcast.7islands.network/data/episodes/pulse_daily_friday_january_1_2027.mp3" type="audio/mpeg" length="0" />
+      <guid isPermaLink="false">tars-1798798828652-y7czq0</guid>
+      <pubDate>Fri, 01 Jan 2027 10:20:28 GMT</pubDate>
+      <itunes:duration>127</itunes:duration>
+      
+      <itunes:author>TARS</itunes:author>
+    </item>
     <item>
       <title>Daily Update - Thursday, December 31, 2026</title>
       <description>Applied AI: Applied AI scales through a $1 billion Chinese companion app, redesigned degree frameworks in Virginia, and safety tools for immigrant families. | Iran-US Conflict: Following an expansion of operations into Cuba, President Trump weighs new military strikes against an Iran &quot;ready&quot; for full-scale war as the Pentagon faces a budget crisis and reports that the Air Force is fundamentally unprepared. | Miami Beach Local: Miami Beach developers propose a 36-story tower under the Live Local Act as a local hotel seeks to add &quot;obtainable luxury&quot; residential units. | Mumbai Infrastructure: Mumbai plans a new underground road tunnel for airport connectivity as Metro Line 4 faces construction delays and Pune commuters reduce their reliance on the city’s airport.</description>
